@@ -20,9 +20,44 @@ DAY = re.compile(
     r'\b(?P<en>\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s*,?\s*20\d{2})\b|'
     r'\b(?P<us>(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?\s*,?\s*20\d{2})\b', re.I)
 EVENT_WORD = re.compile(r'open[\s_-]*days?|information[\s_-]*days?|info[\s_-]*days?|briefing|taster|seminar|campus\s*tour|開放日|开放日|資訊日|信息日|簡介會|简介会|講座|导赏|導賞', re.I)
+MEDIA_WORD = re.compile(r'replay|recorded\s+(?:talk|session)|virtual\s+(?:campus\s+)?(?:tour|open\s*day)|360.?\s*(?:tour|campus)|重溫|重温|錄影|錄像|虛擬|虚拟|全景', re.I)
+APPLICATION_WORD = re.compile(r'admission\s+applications?|applications?\s+(?:for|to|period|open|close|deadline)|discretionary\s+places|自行分配學位|自行分配学位|入學申請|入学申请|中一.{0,6}申請|中一.{0,6}申请', re.I)
+REGISTRATION_WORD = re.compile(r'registr(?:ation|ations)|register|booking|enrol(?:ment|lment)|報名|报名|登記|登记|預約|预约', re.I)
+INTERNAL_WORD = re.compile(r'rehears(?:al|als)|彩排|綵排', re.I)
+TOPIC_LABELS = {'event': 'Open day / information session',
+                'event_registration': 'Event registration notice',
+                'admission_application': 'School admission application',
+                'media': 'Replay / virtual visit notice',
+                'internal_activity': 'School rehearsal / internal activity',
+                'unclear': 'Notice details need checking'}
 SOURCE_FIELDS = ('url', 'kind', 'status', 'checked_at', 'last_success_at', 'http_status',
                  'error', 'changed', 'deferral_reason', 'role', 'official_evidence_url')
 NOTICE_FIELDS = ('url', 'source_url', 'title', 'snippet', 'date_mentions', 'first_seen_at', 'last_seen_at')
+
+
+def notice_topic(title, snippet):
+    """Classify subject only. Neither a date role nor availability is inferred.
+
+    A specific heading outranks a snippet because menus and neighbouring news
+    often contaminate excerpts. Mixed topics on a generic page stay unclear.
+    """
+    def subject(text):
+        if INTERNAL_WORD.search(text):
+            return 'internal_activity'
+        if MEDIA_WORD.search(text):
+            return 'media'
+        if EVENT_WORD.search(text):
+            return 'event_registration' if REGISTRATION_WORD.search(text) else 'event'
+        if APPLICATION_WORD.search(text):
+            return 'admission_application'
+        return 'unclear'
+
+    heading = subject(title or '')
+    if heading != 'unclear':
+        return heading
+    text = snippet or ''
+    topics = sum(bool(pattern.search(text)) for pattern in (MEDIA_WORD, EVENT_WORD, APPLICATION_WORD))
+    return subject(text) if topics == 1 else 'unclear'
 
 
 def exact_days(text):
@@ -80,9 +115,11 @@ def build_ui_feed(payload, *, today=None):
             notice['snippet'] = (notice.get('snippet') or '')[:280]
             text = notice['title'] + ' ' + notice['snippet']
             days = exact_days(text)
+            topic = notice_topic(notice['title'], notice['snippet'])
             notice.update(status='review_required', currently_listed=(
                 original.get('source_url', original.get('url')), original.get('url'), original.get('title')) in current,
-                future_date_mentions=[day.isoformat() for day in days if day >= today])
+                future_date_mentions=[day.isoformat() for day in days if day >= today],
+                notice_type=topic, notice_type_label=TOPIC_LABELS[topic])
             notices.append((notice, bool(EVENT_WORD.search(text)), bool(days)))
         # Dates only rank excerpts. No field in this feed asserts an event date.
         notices.sort(key=lambda item: item[0].get('last_seen_at', ''), reverse=True)

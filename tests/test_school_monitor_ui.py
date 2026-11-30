@@ -89,6 +89,35 @@ class MonitorUITests(unittest.TestCase):
         self.assertNotIn('event_date', row['notices'][0])
         self.assertEqual(row['notices'][0]['status'], 'review_required')
 
+    def test_notice_topics_distinguish_booking_application_media_and_events(self):
+        examples = [
+            ('Open Day 5 December 2026', '', 'event'),
+            ('中一簡介會報名', '2026年12月5日', 'event_registration'),
+            ('Register for our Information Day', '', 'event_registration'),
+            ('S1 Admission Application 2027/28', 'Information Day 5 December 2026 is in the site menu', 'admission_application'),
+            ('中一自行分配學位申請', '開放日 網站導覽', 'admission_application'),
+            ('Virtual campus tour', '', 'media'),
+            ('Information Day replay', '', 'media'),
+            ('Open Day Rehearsals (pm) 9 December 2026', '', 'internal_activity'),
+            ('開放日彩排（下午）', '', 'internal_activity'),
+            ('Latest news', 'School office notice', 'unclear'),
+        ]
+        for title, snippet, expected in examples:
+            with self.subTest(title=title):
+                original = self.notice(title)
+                original['snippet'] = snippet
+                notice = self.m.build_ui_feed(self.payload([original]), today=date(2026, 11, 30))['schools'][0]['notices'][0]
+                self.assertEqual(notice.get('notice_type'), expected)
+                self.assertTrue(notice.get('notice_type_label'))
+                self.assertEqual(notice['status'], 'review_required')
+                self.assertNotIn('start_date', notice)
+
+    def test_generic_page_with_multiple_topics_remains_unclear(self):
+        original = self.notice('School news')
+        original['snippet'] = 'Admission applications open 1 December 2026. Information Day 5 December 2026. Virtual campus tour.'
+        notice = self.m.build_ui_feed(self.payload([original]), today=date(2026, 11, 30))['schools'][0]['notices'][0]
+        self.assertEqual(notice.get('notice_type'), 'unclear')
+
 
 if __name__ == '__main__':
     unittest.main()
