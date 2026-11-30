@@ -12,10 +12,30 @@ spec.loader.exec_module(roster)
 
 
 class ReviewedEventTests(unittest.TestCase):
+    def test_source_rechecks_preserve_distinct_observations_and_are_idempotent(self):
+        url='https://school.test/admissions'
+        before=[{'type':'school_website','url':url,'checked_date':'2026-10-01','access_status':'search_indexed_only'},
+                {'type':'school_website','url':url,'checked_date':'2026-10-02','access_status':'read'}]
+        fresh={'type':'school_website','url':url,'checked_date':'2026-11-30','access_status':'read'}
+        data={'schools':[{'id':'sample','events':[],'sources':copy.deepcopy(before)}]}
+        overlay={'schools':[{'id':'sample','events':[],'sources':[fresh]}]}
+        roster.apply_reviewed_events(data,overlay)
+        roster.apply_reviewed_events(data,overlay)
+        self.assertEqual(data['schools'][0]['sources'],before+[fresh])
+
+    def test_registration_deadline_without_event_day_does_not_claim_dated_coverage(self):
+        data={'schools':[{'id':'sample','events':[], 'year_coverage':[{'year':2026,'status':'not_researched'}]}]}
+        notice={'event_id':'deadline-only','event_year':2026,'record_type':'registration_notice',
+                'start_date':None,'visit_registration':{'closes_date':'2026-12-02'},
+                'verification':{'checked_date':'2026-11-30'}}
+        roster.apply_reviewed_events(data,{'schools':[{'id':'sample','events':[notice]}]})
+        self.assertEqual(data['schools'][0]['year_coverage'][0]['status'],'registration_notice_found')
+        self.assertIsNone(data['schools'][0]['events'][0]['start_date'])
+
     def test_reviewed_overlay_preserves_identity_academics_and_history(self):
         data = {'schools': [{'id': 'sample', 'events': [{'event_id': 'old'}], 'academic_reference': {'keep': True}, 'year_coverage': [{'year': 2024, 'status': 'not_researched'}, {'year': 2026, 'status': 'not_researched'}]}]}
         original = copy.deepcopy(data)
-        event = {'event_id': 'new', 'event_year': 2026, 'verification': {'checked_date': '2026-11-02'}}
+        event = {'event_id': 'new', 'event_year': 2026, 'start_date':'2026-12-05', 'verification': {'checked_date': '2026-11-02'}}
         overlay = {'schools': [{'id': 'sample', 'events': [event]}]}
         roster.apply_reviewed_events(data, overlay)
         roster.apply_reviewed_events(data, overlay)

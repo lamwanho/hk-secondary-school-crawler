@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30T07:20:00Z",
+  "items": [
+    {
+      "id": "puikiu-secondary-admission-replay-2024",
+      "school_id": "edb-560553",
+      "title": "2024–2025 中學入學簡介會錄影重溫",
+      "kind": "replay",
+      "url": "https://www.puikiu.edu.hk/tc/news_detail.php?id=380",
+      "source_url": "https://www.puikiu.edu.hk/tc/news_detail.php?id=380",
+      "verified_date": "2026-11-30",
+      "event_date": "2024-01-13",
+      "description": "校方文章提供中學招生簡介會錄影連結，內容包括學校概況、中學部課程及報名程序。歷史錄影，入學安排請另查最新公告。"
+    },
+    {
+      "id": "mostt-secondary-admission-replay-2026-2027",
+      "school_id": "edb-190772",
+      "title": "2026–2027 中一入學講座暨資訊日直播重溫",
+      "kind": "replay",
+      "url": "https://www.mosttss.edu.hk/tc/album-details.php?cid=2&id=313&wid=69",
+      "source_url": "https://www.mosttss.edu.hk/tc/",
+      "verified_date": "2026-11-30",
+      "description": "校方首頁明列直播重溫，連至附有 YouTube 播放器的專頁。專頁標示 2025年12月6日；活動日期未另行核實。歷史錄影，並非即將舉行的活動。"
+    },
+    {
+      "id": "tkp-online-information-day",
+      "school_id": "edb-170658",
+      "title": "網上資訊日：學校介紹、分享及360°校園遊",
+      "kind": "virtual_open_day",
+      "url": "https://www.tkp.edu.hk/web/information/infoday/",
+      "source_url": "https://www.tkp.edu.hk/web/information/infoday/",
+      "verified_date": "2026-11-30",
+      "description": "校方網上資訊日專頁提供辦學理念、家長分享、學生分享及360°虛擬校園遊影片。活動日期未公布，不代表2026年度實體開放日。"
+    },
+    {
+      "id": "yaodao-360-campus-tour",
+      "school_id": "edb-560499",
+      "title": "360°虛擬校園導覽",
+      "kind": "virtual_tour",
+      "url": "https://www.cpcydss.edu.hk/virtualschooltour/",
+      "source_url": "https://www.cpcydss.edu.hk/infodayinfo/",
+      "verified_date": "2026-11-30",
+      "description": "校方簡介會專頁連至互動全景導覽，可瀏覽校門及校內設施。導覽拍攝日期未公布；並非簡介會錄影。"
+    },
+    {
+      "id": "tackching-360-vr-tour",
+      "school_id": "edb-170852",
+      "title": "德貞360：虛擬校園遊踪",
+      "kind": "virtual_tour",
+      "url": "https://www.tackching.edu.hk/tc/news_detail.php?id=917",
+      "source_url": "https://www.tackching.edu.hk/tc/news_detail.php?id=917",
+      "verified_date": "2026-11-30",
+      "description": "校方專頁提供德貞360 Matterport 導覽及VR使用指引。文章標示2026年1月12日，導覽拍攝日期未公布。"
+    },
+    {
+      "id": "marymount-virtual-tour",
+      "school_id": "edb-512869",
+      "title": "Marymount Secondary School Virtual Tour",
+      "kind": "virtual_tour",
+      "url": "https://vt.bds.hk/mss/index.htm",
+      "source_url": "https://www.mss.edu.hk/en/index.php",
+      "verified_date": "2026-11-30",
+      "description": "校方首頁連至互動校園全景導覽，展示校舍及學生導覽畫面。導覽拍攝日期未公布；並非入學講座錄影。"
+    },
+    {
+      "id": "mostt-activity-hub-virtual-tour",
+      "school_id": "edb-190772",
+      "title": "MOSTT Activity Hub Virtual Tour",
+      "kind": "virtual_tour",
+      "url": "https://www.mosttss.edu.hk/tc/album-details.php?cid=2&id=404&wid=69",
+      "source_url": "https://www.mosttss.edu.hk/tc/",
+      "verified_date": "2026-11-30",
+      "description": "校方首頁及專頁提供活動中心 Matterport 導覽。專頁標示2026年10月12日，導覽拍攝日期未公布；範圍為活動中心。"
+    }
+  ]
+}

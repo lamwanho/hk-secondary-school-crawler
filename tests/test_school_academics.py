@@ -107,9 +107,30 @@ class AcademicTests(unittest.TestCase):
         self.assertEqual(len(seed['records']),439)
         self.assertEqual(len(data['schools']),478)
         byid={s['id']:s for s in data['schools']}
+        reviewed={s['id']:s for s in read(root/'seed/reviewed-events.json')['schools']}
         for original in source['schools']:
+            actual=byid[original['id']]
+            corrections=reviewed.get(original['id'],{})
+            event_updates={e['event_id']:e for e in corrections.get('events',[])}
+            actual_events={e['event_id']:e for e in actual['events']}
             for key,value in original.items():
-                if key!='reference_band':self.assertEqual(byid[original['id']][key],value,(original['id'],key))
+                if key not in ('reference_band','events','sources','year_coverage'):
+                    self.assertEqual(actual[key],value,(original['id'],key))
+            # Reviewed source corrections replace the same stable event ID;
+            # unrelated years, school facts and prior evidence must survive.
+            for old in original['events']:
+                self.assertEqual(actual_events[old['event_id']],event_updates.get(old['event_id'],old))
+            source_updates={(s.get('type'),s['url']):s for s in corrections.get('sources',[])}
+            for old_source in original['sources']:
+                expected=source_updates.get((old_source.get('type'),old_source['url']),old_source)
+                self.assertIn(expected,actual['sources'])
+            reviewed_years={e['event_year'] for e in event_updates.values() if e.get('start_date')}
+            coverage_by_year={c['year']:c for c in actual['year_coverage']}
+            for cell in original['year_coverage']:
+                if cell['year'] not in reviewed_years:
+                    self.assertEqual(coverage_by_year[cell['year']],cell)
+                else:
+                    self.assertEqual(coverage_by_year[cell['year']]['status'],'dated_event_found')
         for sid, band in {'diocesan-boys-school':'1B','st-margarets-coeducational-english-secondary-primary':'1B','edb-543560':'1A','edb-558079':'1B'}.items():
             self.assertEqual(byid[sid]['reference_band']['display'],band)
             self.assertEqual(byid[sid]['reference_band']['source_type'],'user_correction')

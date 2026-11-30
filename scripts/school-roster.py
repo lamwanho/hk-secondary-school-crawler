@@ -289,10 +289,15 @@ def apply_reviewed_events(data, reviewed):
         years = {event.get('event_year') for event in correction.get('events', [])}
         for cell in school.get('year_coverage', []):
             if cell['year'] in years:
-                cell.update(status='dated_event_found', notes='Cited event found; this is not an exhaustive review of every event in this year.', checked_date=max(dates, default=''))
-        sources = {(source.get('type'), source['url']): source for source in school.get('sources', [])}
-        sources.update({(source.get('type'), source['url']): copy.deepcopy(source) for source in correction.get('sources', [])})
-        school['sources'] = list(sources.values())
+                dated=any(event.get('event_year')==cell['year'] and event.get('start_date') for event in school['events'])
+                cell.update(status='dated_event_found' if dated else 'registration_notice_found',
+                            notes='Cited event found; this is not an exhaustive review of every event in this year.' if dated else 'Registration information found; the event date is not verified.',
+                            checked_date=max(dates, default=''))
+        sources = list(school.get('sources', []))
+        for source in correction.get('sources', []):
+            if source not in sources:
+                sources.append(copy.deepcopy(source))
+        school['sources'] = sources
         if school.get('directory_status') == 'official_directory_only_history_not_researched':
             school['directory_status'] = 'official_directory_with_reviewed_events'
     if seen:
