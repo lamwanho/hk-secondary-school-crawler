@@ -12,10 +12,13 @@ The existing Study website reads these files directly. No access to a private re
 
 - [School facts and reviewed events](https://raw.githubusercontent.com/lamwanho/hk-secondary-school-crawler/main/docs/data/pilot.json)
 - [2027 planning estimates](https://raw.githubusercontent.com/lamwanho/hk-secondary-school-crawler/main/docs/data/forecasts.json)
-- [Source-check results and candidate announcements](https://raw.githubusercontent.com/lamwanho/hk-secondary-school-crawler/main/docs/data/monitor.json)
+- [Compact source-check results and recent notice previews](https://raw.githubusercontent.com/lamwanho/hk-secondary-school-crawler/main/docs/data/monitor-ui.json)
+- [Complete source-check and candidate history](https://raw.githubusercontent.com/lamwanho/hk-secondary-school-crawler/main/docs/data/monitor.json)
 - [Directory coverage and exclusions](https://raw.githubusercontent.com/lamwanho/hk-secondary-school-crawler/main/docs/data/coverage.json)
 
 The 28 previously reviewed records and their 2024 onward event history are preserved. The other 450 schools initially have directory facts and explicit historical research gaps. Missing values are unknown, never invented. A successful crawler fetch is not manual verification of dates or registration availability. All detected notices require review before promotion to the reviewed events array.
+
+The bounded [30 November event audit](docs/EVENT-AUDIT-2026-11-30.md) adds eleven missing upcoming events. The published dataset now has 72 event records, 69 dated, across 40 schools; 38 schools have dated records. This remains incomplete coverage. No future registration opening was confirmed within that audit batch; future published deadlines are retained separately from opening dates and live seat availability.
 
 An owner-supplied academic compilation enriches 439 matched schools: 427 schools now have current unofficial reference bands, including the owner additions on 2 November 2026, 279 have imported progression claims and 263 have school-specific subject-statistic claims. Imported numbers retain actual cohorts, approximation wording and a school-verification-pending status. Entry thresholds, university offers, actual destinations, combined degree/subdegree measures and Hong Kong benchmarks are kept separate. Owner band corrections and all earlier event evidence are preserved. See [academic provenance and audit](docs/ACADEMIC-DATA.md).
 

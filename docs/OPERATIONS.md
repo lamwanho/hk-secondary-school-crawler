@@ -96,6 +96,33 @@ metadata, short titles/snippets, dates-as-mentioned and source URLs persist.
 No OCR or unbounded attachment crawl runs. The repository keeps the latest
 30 timestamped monitor snapshots; older committed snapshots remain in Git history.
 
+### Parent-facing discovery preview
+
+The publication step also builds `docs/data/monitor-ui.json` offline from the
+latest checkpoint. It preserves every school and source-access row, the original
+run summary and timestamps, and up to twelve recent useful notice excerpts per
+school. The complete discovery history stays in `monitor.json`; preview counts
+are labelled separately from the full retained notice count. The November 30
+snapshot is about 90% smaller, reducing phone download and parsing work.
+
+`future_date_mentions` contains exact date mentions only, including English
+ordinals. These may be deadlines, rehearsals or CMS dates; they are not event
+records. The website labels candidate notices as unverified and gives them no
+calendar action. `currently_listed` uses retained source notice keys rather than
+pretending that every historical excerpt is still on the current page.
+
+Outgoing requests now percent-encode Chinese characters and spaces without
+changing the recorded source URL or query separators. Empty anchor attributes
+are normalized before joining text. Access challenges and unreadable PDFs still
+remain failures; these fixes do not bypass access controls or verify dates.
+
+The source queue remains bounded to forty retained full source records per
+school. Retained sources rotate, but newly discovered pages and the cap can
+displace an unattempted endpoint. Deferred links therefore are not a promise
+that every saved page will eventually be checked. Poster-only content, blocked
+social posts and unreviewed candidates remain explicit coverage gaps. See the
+30 November event audit for the bounded batch of separately verified additions.
+
 ## Local operation and checks
 
 ### Reviewed event corrections

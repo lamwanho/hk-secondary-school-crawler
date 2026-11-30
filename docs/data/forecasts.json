@@ -3,7 +3,7 @@
   "record_type": "planning_forecast_dataset",
   "target_year": 2027,
   "target_year_kind": "event_calendar_year",
-  "generated_at": "2026-11-02",
+  "generated_at": "2026-11-30",
   "method": "comparable-history-month-windows-v1",
   "historical_calendar_years": [
     2024,
@@ -2930,22 +2930,83 @@
       "id": "edb-170100",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
-      "registration_window": null,
-      "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.bhjs.edu.hk/en/site/view?name=Info+Day"
+        ],
+        "source_event_ids": [
+          "edb-170100-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
+      "registration_window": {
+        "start": "2027-10-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.bhjs.edu.hk/en/site/view?name=Info+Day"
+        ],
+        "source_event_ids": [
+          "edb-170100-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
+      "registration_status": "estimated",
+      "watch_from": "2027-08-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-170100-2026-12-05-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-170100-2026-12-05-information-day",
+          "title": "65th Anniversary Open Day cum School Information Day",
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.bhjs.edu.hk/en/site/view?name=Info+Day"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [
+            {
+              "kind": "talk_registration",
+              "date": "2026-11-02"
+            }
+          ],
+          "notes": [
+            "General school opening hours are 09:00–17:00. Briefing registration is separate; general visit registration requirements are not explicit.",
+            "Briefing registration ran 2–9 November; confirmation was scheduled after 10 November. No new booking opening is stated."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
-        "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -3480,22 +3541,62 @@
       "id": "edb-190560",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.cdgfss.edu.hk/tc/news-details.php?wid=42&cid=14&id=968"
+        ],
+        "source_event_ids": [
+          "edb-190560-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
       "registration_window": null,
       "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "watch_from": "2027-09-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-190560-2026-12-05-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-190560-2026-12-05-information-day",
+          "title": "中一入學簡介會暨主恩教室",
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": null,
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.cdgfss.edu.hk/tc/news-details.php?wid=42&cid=14&id=968"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [],
+          "notes": [
+            "A dated school news article explicitly announces 5 December 2026. Times, booking dates and live availability were not stated in the text read.",
+            "The announcement text read does not explicitly give a venue or mode."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
         "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -4096,22 +4197,90 @@
       "id": "edb-114111",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
-      "registration_window": null,
-      "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://docs.google.com/forms/d/e/1FAIpQLScbINYnT95RgGSzTTMMoDpnqO7rKxYRuKMehutg3_cgXns8xw/viewform?usp=header",
+          "https://www.cneccc.edu.hk/admission"
+        ],
+        "source_event_ids": [
+          "edb-114111-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
+      "registration_window": {
+        "start": "2027-09-01",
+        "end": "2027-11-30",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 2,
+        "source_urls": [
+          "https://docs.google.com/forms/d/e/1FAIpQLScbINYnT95RgGSzTTMMoDpnqO7rKxYRuKMehutg3_cgXns8xw/viewform?usp=header",
+          "https://www.cneccc.edu.hk/admission"
+        ],
+        "source_event_ids": [
+          "edb-114111-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
+      "registration_status": "estimated",
+      "watch_from": "2027-07-03",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-114111-2026-12-05-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-114111-2026-12-05-information-day",
+          "title": "F.1 Admission Information Day",
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.cneccc.edu.hk/admission",
+            "https://docs.google.com/forms/d/e/1FAIpQLScbINYnT95RgGSzTTMMoDpnqO7rKxYRuKMehutg3_cgXns8xw/viewform?usp=header"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [
+            {
+              "kind": "talk_registration",
+              "date": "2026-10-01"
+            },
+            {
+              "kind": "visit_registration",
+              "date": "2026-10-01"
+            }
+          ],
+          "notes": [
+            "Two alternative sessions, with a break between 12:00 and 14:00; the event envelope is not a continuous programme.",
+            "The school-linked form states the year, both sessions and registration period. An accessible form is not evidence that late bookings are accepted."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
-        "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -4316,22 +4485,62 @@
       "id": "edb-560499",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.cpcydss.edu.hk/infodayinfo/"
+        ],
+        "source_event_ids": [
+          "edb-560499-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
       "registration_window": null,
       "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "watch_from": "2027-09-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-560499-2026-12-05-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-560499-2026-12-05-information-day",
+          "title": "中一自行收生簡介會及校園遊覽",
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.cpcydss.edu.hk/infodayinfo/"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [],
+          "notes": [
+            "Seating begins at 13:45. The published 2 December deadline is still ahead of the check date.",
+            "No registration opening date or opening time is stated. A future closing deadline does not prove remaining places."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
         "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -5284,22 +5493,63 @@
       "id": "edb-170569",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://docs.google.com/forms/d/e/1FAIpQLScVIiWmRNAp1zA1xaq2w0snOfusbXyFKALwPcTq7ryjo2Prmg/closedform",
+          "https://www.hfcc.edu.hk/admission/admission_info/"
+        ],
+        "source_event_ids": [
+          "edb-170569-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
       "registration_window": null,
       "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "watch_from": "2027-09-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-170569-2026-12-05-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-170569-2026-12-05-information-day",
+          "title": "S1 Information Session",
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.hfcc.edu.hk/admission/admission_info/",
+            "https://docs.google.com/forms/d/e/1FAIpQLScVIiWmRNAp1zA1xaq2w0snOfusbXyFKALwPcTq7ryjo2Prmg/closedform"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [],
+          "notes": [
+            "The school page still displays an enrolment link, but the linked school-created form explicitly reports closure. No opening or closing date is published in the evidence read."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
         "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -5416,22 +5666,62 @@
       "id": "edb-545201",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
+      "activity_family": "fete",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://sunfc.edu.hk/zh_tw/news/view?id=76"
+        ],
+        "source_event_ids": [
+          "edb-545201-2026-12-19-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
       "registration_window": null,
       "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "watch_from": "2027-09-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-545201-2026-12-19-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-545201-2026-12-19-information-day",
+          "title": "2027–2028入學簡介會、校園導賞暨25周年校慶嘉年華",
+          "start_date": "2026-12-19",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "fete",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://sunfc.edu.hk/zh_tw/news/view?id=76"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [],
+          "notes": [
+            "The event is confirmed by the official school page’s recent-news registration link, not by the unrelated article heading.",
+            "No times, booking opening/closing dates or capacity are verified."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
         "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -6142,22 +6432,62 @@
       "id": "edb-190853",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
+      "activity_family": "information_day",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.kingling.edu.hk/en/particulars-2027-2028-s1-information-day"
+        ],
+        "source_event_ids": [
+          "edb-190853-2026-12-06-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
       "registration_window": null,
       "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "watch_from": "2027-09-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-190853-2026-12-06-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-190853-2026-12-06-information-day",
+          "title": "S1 Information Day",
+          "start_date": "2026-12-06",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "information_day",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.kingling.edu.hk/en/particulars-2027-2028-s1-information-day"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [],
+          "notes": [
+            "Two sessions with a break from 10:30 to 11:00. School specifies registration but no opening or closing dates.",
+            "The registration redirect was inaccessible through the research tool; no booking availability is claimed."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
         "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -9992,22 +10322,63 @@
       "id": "edb-170488",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://docs.google.com/forms/d/e/1FAIpQLSfJg_nC9QP8xp-1W9huWjiZOdyhJYhsG2Q6OVsn1DSeh9IupQ/viewform",
+          "https://www.spslt.edu.hk/news"
+        ],
+        "source_event_ids": [
+          "edb-170488-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
       "registration_window": null,
       "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "watch_from": "2027-09-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-170488-2026-12-05-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-170488-2026-12-05-information-day",
+          "title": "S1 Information Day",
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.spslt.edu.hk/news",
+            "https://docs.google.com/forms/d/e/1FAIpQLSfJg_nC9QP8xp-1W9huWjiZOdyhJYhsG2Q6OVsn1DSeh9IupQ/viewform"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [],
+          "notes": [
+            "The Chinese announcement gives 09:00–12:00. The form has an accessible first page but does not establish remaining seats."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
         "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -10058,22 +10429,62 @@
       "id": "edb-530689",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.hksrl.edu.hk/en/content.php?wid=363"
+        ],
+        "source_event_ids": [
+          "edb-530689-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
       "registration_window": null,
       "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "watch_from": "2027-09-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-530689-2026-12-05-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-530689-2026-12-05-information-day",
+          "title": "Form One Admission Talk and Campus Visit",
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.hksrl.edu.hk/en/content.php?wid=363"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [],
+          "notes": [
+            "14:00–14:30 is on-site check-in, not an online booking opening time.",
+            "Hall seating is first come first served, with classroom live broadcast overflow. No public remote session or replay is confirmed."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
         "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -11950,22 +12361,65 @@
       "id": "edb-552810",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.uccke.edu.hk/2026/11/14/2027-2028-s-1-briefing-session-5-campus-tour-anniversary-open-day/",
+          "https://www.uccke.edu.hk/event/2027-28-s-1-briefing-session-5-1000am-1200nn/"
+        ],
+        "source_event_ids": [
+          "edb-552810-2026-12-12-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
       "registration_window": null,
       "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "watch_from": "2027-09-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-552810-2026-12-12-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-552810-2026-12-12-information-day",
+          "title": "S.1 Briefing Session (5) and Campus Tour — Anniversary Open Day",
+          "start_date": "2026-12-12",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.uccke.edu.hk/event/2027-28-s-1-briefing-session-5-1000am-1200nn/",
+            "https://www.uccke.edu.hk/2026/11/14/2027-2028-s-1-briefing-session-5-campus-tour-anniversary-open-day/"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [],
+          "notes": [
+            "Each campus tour is approximately 20 minutes. The wider tour window does not mean the briefing lasts all day.",
+            "Ticketed briefing attendees should arrive 20 minutes early. On-campus live broadcast overflow is described.",
+            "No event registration opening or closing date was stated in the pages read."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
         "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {
@@ -12434,22 +12888,83 @@
       "id": "edb-511030",
       "record_type": "planning_forecast",
       "target_year": 2027,
-      "activity_family": null,
-      "status": "unknown",
-      "event_window": null,
-      "registration_window": null,
-      "registration_status": "unknown_no_dated_opening",
-      "watch_from": null,
+      "activity_family": "s1_admissions",
+      "status": "estimated",
+      "event_window": {
+        "start": "2027-11-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.ywgs.edu.hk/s1-admission/"
+        ],
+        "source_event_ids": [
+          "edb-511030-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
+      "registration_window": {
+        "start": "2027-10-01",
+        "end": "2027-12-31",
+        "confidence": "low",
+        "sample_count": 1,
+        "sample_years": [
+          2026
+        ],
+        "record_count": 1,
+        "source_urls": [
+          "https://www.ywgs.edu.hk/s1-admission/"
+        ],
+        "source_event_ids": [
+          "edb-511030-2026-12-05-information-day"
+        ],
+        "basis": "One observed year only; rough observed month plus one month either side. Recurrence is unconfirmed.",
+        "uncertainty": "Planning estimate only; no school announcement, guaranteed date, or statistical probability."
+      },
+      "registration_status": "estimated",
+      "watch_from": "2027-08-02",
       "watch_lead_days": 60,
-      "source_event_ids": [],
+      "source_event_ids": [
+        "edb-511030-2026-12-05-information-day"
+      ],
       "official_event_ids": [],
-      "history": [],
+      "history": [
+        {
+          "event_id": "edb-511030-2026-12-05-information-day",
+          "title": "School Information Session on S1 Admission",
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "activity_family": "s1_admissions",
+          "evidence_level": "school_page_verified",
+          "source_urls": [
+            "https://www.ywgs.edu.hk/s1-admission/"
+          ],
+          "included": true,
+          "exclusion_reason": null,
+          "registration_open_dates": [
+            {
+              "kind": "talk_registration",
+              "date": "2026-11-02"
+            }
+          ],
+          "notes": [
+            "Two alternative sessions with a break from 12:15 to 14:15. Registration status and ticket lookup are separate from new bookings.",
+            "Admission application collection from 7 December is separate from event registration; it is not a new event booking opening."
+          ]
+        }
+      ],
       "excluded_events": [],
       "notes": [
         "Target is calendar year 2027, not the 2027/28 entry academic year.",
         "Watch date is a planning reminder to check official sources; it does not activate monitoring or guarantee a seat.",
-        "Registration opening is unknown; no opening date is inferred from the event date or another school.",
-        "No comparable dated 2024–2026 sample; timing is unknown. Missing evidence does not establish no event."
+        "Only one comparable dated year was found; recurrence and future format are unconfirmed."
       ]
     },
     {

@@ -19,7 +19,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from urllib.error import HTTPError, URLError
-from urllib.parse import urldefrag, urljoin, urlsplit, unquote_plus
+from urllib.parse import urldefrag, urljoin, urlsplit, urlunsplit, unquote_plus, quote
 from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
 
@@ -55,6 +55,19 @@ def safe_url(url):
         return bool(parsed.scheme in ("http", "https") and parsed.hostname and not parsed.username and not parsed.password)
     except ValueError:
         return False
+
+
+def request_url(url):
+    """Encode publisher URLs for transport without rewriting query semantics.
+
+    Preserve existing percent escapes, plus signs and URL separators. Retained
+    source URLs stay unchanged; only the outgoing request needs ASCII encoding.
+    """
+    parsed = urlsplit(url)
+    return urlunsplit((parsed.scheme, parsed.netloc,
+                      quote(parsed.path, safe="/%:@!$&'()*+,;=-._~"),
+                      quote(parsed.query, safe="%/?@:!$&'()*+,;=-._~"),
+                      quote(parsed.fragment, safe="%/?@:!$&'()*+,;=-._~")))
 
 
 def social_url(url):
@@ -117,9 +130,9 @@ class NoticeParser(HTMLParser):
             self.in_title = True
         if tag == "a":
             attributes = dict(attrs)
-            self.anchor = {"href": attributes.get("href", ""), "text": [attributes.get("title", "")]}
+            self.anchor = {"href": attributes.get("href") or "", "text": [attributes.get("title") or ""]}
         if tag == "img":
-            alt = dict(attrs).get("alt", "")
+            alt = dict(attrs).get("alt") or ""
             if self.anchor:
                 self.anchor["text"].append(alt)
 
@@ -228,7 +241,7 @@ def fetch_url(url, previous=None, timeout=8, retries=1):
         headers["If-Modified-Since"] = previous["last_modified"]
     for attempt in range(retries + 1):
         try:
-            with urlopen(Request(url, headers=headers), timeout=timeout) as response:
+            with urlopen(Request(request_url(url), headers=headers), timeout=timeout) as response:
                 final_url = response.geturl()
                 if host(final_url) != host(url):
                     raise FetchError("redirect_outside_host", "Redirected outside the monitored host")

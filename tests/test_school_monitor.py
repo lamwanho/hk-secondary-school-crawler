@@ -67,6 +67,38 @@ class MonitorTests(unittest.TestCase):
         self.assertNotIn("https://evil.test/admissions", links)
         self.assertFalse(any("logout" in u for u in links))
 
+    def test_boolean_anchor_title_and_image_alt_do_not_crash_parser(self):
+        notices, links = self.m.extract_notices(self.school['website'],
+            '<a href="/admission" title><img alt>中一入學</a>')
+        self.assertIn('https://school.edu.hk/admission', links)
+        self.assertTrue(any(n['title'] == '中一入學' for n in notices))
+
+    def test_request_url_encodes_unicode_spaces_once_and_preserves_query(self):
+        url = 'https://school.edu.hk/入學/Info Day%20A.pdf?name=中一+Admission&next=%2Fnews#日期'
+        encoded = self.m.request_url(url)
+        self.assertEqual(encoded, 'https://school.edu.hk/%E5%85%A5%E5%AD%B8/Info%20Day%20A.pdf?name=%E4%B8%AD%E4%B8%80+Admission&next=%2Fnews#%E6%97%A5%E6%9C%9F')
+        self.assertEqual(self.m.request_url(encoded), encoded)
+
+    def test_fetches_unicode_space_path_with_a_real_local_http_request(self):
+        requests = []
+        class Handler(BaseHTTPRequestHandler):
+            def do_GET(self):
+                requests.append(self.path)
+                self.send_response(200)
+                self.send_header('Content-Type', 'text/html; charset=utf-8')
+                self.end_headers()
+                self.wfile.write(b'<p>Open day</p>')
+            def log_message(self, *args):
+                pass
+        server = ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        try:
+            self.m.fetch_url(f'http://127.0.0.1:{server.server_port}/中一/Info Day?next=%2Fnews')
+            self.assertEqual(requests, ['/%E4%B8%AD%E4%B8%80/Info%20Day?next=%2Fnews'])
+        finally:
+            server.shutdown()
+            server.server_close()
+
     def test_failed_source_retains_last_good_and_notices(self):
         old = {"id": "sample", "sources": [{"url": self.school["website"], "status": "ok", "last_success_at": "2026-10-25T00:15:00Z", "content_hash": "oldhash"}], "notices": [{"url": self.school["website"], "source_url": self.school["website"], "title": "Open day", "snippet": "Open day", "date_mentions": [], "first_seen_at": "2026-10-25T00:15:00Z", "last_seen_at": "2026-10-25T00:15:00Z", "status": "review_required"}]}
         def failed(url, previous=None):

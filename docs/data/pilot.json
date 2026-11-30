@@ -2809,12 +2809,16 @@
             "opens_date": "2026-11-02",
             "opens_time": null,
             "closes_date": "2026-11-16",
-            "status": "registration_period",
+            "status": "closed",
             "booking_url": "https://www.hkugac.edu.hk/engage/as-a-student/admission-info-day",
             "method": "Registration period 2–16 November; closes at 16:00 on 16 November. Tickets allocated by computer randomisation; successful applicants notified by email on 23 November. Opening time and live form availability not verified.",
             "closes_time": "16:00",
             "confirmation_date": "2026-11-23",
-            "checked_date": "2026-11-02"
+            "checked_date": "2026-11-30",
+            "previous_observation": {
+              "status": "registration_period",
+              "checked_date": "2026-11-02"
+            }
           },
           "sessions": [
             {
@@ -2844,8 +2848,8 @@
           "chsc_urls": [],
           "verification": {
             "level": "school_page_verified",
-            "notes": "Re-read the correct official Admission Info Day page supplied by the owner. Replaces the incorrect admission-seminars URL. This page confirms event and seminar dates; it does not explicitly waive registration for general visits.",
-            "checked_date": "2026-11-02"
+            "notes": "Re-read the correct official Admission Info Day page supplied by the owner. Replaces the incorrect admission-seminars URL. This page confirms event and seminar dates; it does not explicitly waive registration for general visits. Rechecked on 30 November 2026: the official page still publishes 5 December 08:30–12:30; the seminar booking deadline was 16 November at 16:00.",
+            "checked_date": "2026-11-30"
           },
           "notes": [
             "A 30-minute guided tour follows each seminar; general school-tour station operates 08:30–12:00.",
@@ -2891,7 +2895,7 @@
         {
           "url": "https://www.hkugac.edu.hk/engage/as-a-student/admission-info-day",
           "type": "school_website",
-          "checked_date": "2026-11-02",
+          "checked_date": "2026-11-30",
           "access_status": "read",
           "supports": [
             "2027-2028 S1 Admission Info Day",
@@ -15064,7 +15068,78 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-170100-2026-12-05-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "65th Anniversary Open Day cum School Information Day",
+          "activity_types": [
+            "Open day",
+            "Information day",
+            "Admission talk"
+          ],
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "start_time": "09:00",
+          "end_time": "17:00",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": "Bishop Hall Jubilee School, 2C Oxford Road, Kowloon Tong",
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": null,
+            "method": null,
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": true,
+            "opens_date": "2026-11-02",
+            "opens_time": "09:00",
+            "closes_date": "2026-11-09",
+            "closes_time": "23:59",
+            "status": "closed",
+            "booking_url": "https://www.bhjs.edu.hk/en/site/view?name=Info+Day",
+            "method": "Advance online registration; published registration period has ended.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [
+            {
+              "title": "Briefing session",
+              "start_time": "10:00",
+              "end_time": "11:00",
+              "registration_status": "closed",
+              "checked_date": "2026-11-30"
+            }
+          ],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.bhjs.edu.hk/en/site/view?name=Info+Day"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official school page read; date and programme facts checked",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "General school opening hours are 09:00–17:00. Briefing registration is separate; general visit registration requirements are not explicit.",
+            "Briefing registration ran 2–9 November; confirmation was scheduled after 10 November. No new booking opening is stated."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -15078,8 +15153,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -15087,13 +15163,22 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.bhjs.edu.hk/en/site/view?name=Info+Day",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "170100",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -20608,7 +20693,68 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-190560-2026-12-05-information-day",
+          "event_year": 2026,
+          "admission_year": null,
+          "title": "中一入學簡介會暨主恩教室",
+          "activity_types": [
+            "Admission talk"
+          ],
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "start_time": null,
+          "end_time": null,
+          "timezone": "Asia/Hong_Kong",
+          "mode": "Unknown",
+          "venue": null,
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": null,
+            "method": null,
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://www.cdgfss.edu.hk/",
+            "method": "Announcement directs interested families to the school website for registration; live capacity not checked.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.cdgfss.edu.hk/tc/news-details.php?wid=42&cid=14&id=968"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official school page read; date and programme facts checked",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "A dated school news article explicitly announces 5 December 2026. Times, booking dates and live availability were not stated in the text read.",
+            "The announcement text read does not explicitly give a venue or mode."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -20622,8 +20768,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -20631,13 +20778,22 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.cdgfss.edu.hk/tc/news-details.php?wid=42&cid=14&id=968",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "190560",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -26827,7 +26983,85 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-114111-2026-12-05-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "F.1 Admission Information Day",
+          "activity_types": [
+            "Admission talk",
+            "Campus tour"
+          ],
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "start_time": "09:30",
+          "end_time": "16:30",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": "School Hall, CNEC Christian College",
+          "visit_registration": {
+            "required": null,
+            "opens_date": "2026-10-01",
+            "opens_time": "12:00",
+            "closes_date": "2026-11-22",
+            "closes_time": "18:00",
+            "status": "closed",
+            "booking_url": "https://docs.google.com/forms/d/e/1FAIpQLScbINYnT95RgGSzTTMMoDpnqO7rKxYRuKMehutg3_cgXns8xw/viewform?usp=header",
+            "method": "Published registration deadline has passed; form still renders, which does not establish an extension.",
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": null,
+            "opens_date": "2026-10-01",
+            "opens_time": "12:00",
+            "closes_date": "2026-11-22",
+            "closes_time": "18:00",
+            "status": "closed",
+            "booking_url": "https://docs.google.com/forms/d/e/1FAIpQLScbINYnT95RgGSzTTMMoDpnqO7rKxYRuKMehutg3_cgXns8xw/viewform?usp=header",
+            "method": "Published registration deadline has passed; form still renders, which does not establish an extension.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [
+            {
+              "title": "Admission talk and school tour — Session 1",
+              "start_time": "09:30",
+              "end_time": "12:00",
+              "registration_status": "closed",
+              "checked_date": "2026-11-30"
+            },
+            {
+              "title": "Admission talk and school tour — Session 2",
+              "start_time": "14:00",
+              "end_time": "16:30",
+              "registration_status": "closed",
+              "checked_date": "2026-11-30"
+            }
+          ],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.cneccc.edu.hk/admission",
+            "https://docs.google.com/forms/d/e/1FAIpQLScbINYnT95RgGSzTTMMoDpnqO7rKxYRuKMehutg3_cgXns8xw/viewform?usp=header"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official admissions page and school-linked registration form read",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "Two alternative sessions, with a break between 12:00 and 14:00; the event envelope is not a continuous programme.",
+            "The school-linked form states the year, both sessions and registration period. An accessible form is not evidence that late bookings are accepted."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -26841,8 +27075,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -26850,13 +27085,31 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.cneccc.edu.hk/admission",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
+        },
+        {
+          "type": "school_linked_registration",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScbINYnT95RgGSzTTMMoDpnqO7rKxYRuKMehutg3_cgXns8xw/viewform?usp=header",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "114111",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -29048,7 +29301,77 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-560499-2026-12-05-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "中一自行收生簡介會及校園遊覽",
+          "activity_types": [
+            "Admission talk",
+            "Campus visit"
+          ],
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "start_time": "14:00",
+          "end_time": "17:30",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": "School Hall, CPC Yao Dao Secondary School",
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": null,
+            "method": null,
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": "2026-12-02",
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://www.cpcydss.edu.hk/form/2728SSPAForm.htm",
+            "method": "School advertises registration with a 2 December 2026 deadline; linked form returned no readable text, so remaining capacity is unknown.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [
+            {
+              "title": "Admission briefing and campus visit",
+              "start_time": "14:00",
+              "end_time": "17:30",
+              "registration_status": "unknown",
+              "checked_date": "2026-11-30"
+            }
+          ],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.cpcydss.edu.hk/infodayinfo/"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official school page read; date and programme facts checked",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "Seating begins at 13:45. The published 2 December deadline is still ahead of the check date.",
+            "No registration opening date or opening time is stated. A future closing deadline does not prove remaining places."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -29062,8 +29385,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -29071,13 +29395,22 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.cpcydss.edu.hk/infodayinfo/",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "560499",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -38440,7 +38773,69 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-170569-2026-12-05-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "S1 Information Session",
+          "activity_types": [
+            "Admission talk",
+            "Campus tour"
+          ],
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "start_time": "09:30",
+          "end_time": "12:30",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": "Holy Family Canossian College, 33 Inverness Road",
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "closed",
+            "booking_url": "https://docs.google.com/forms/d/e/1FAIpQLScVIiWmRNAp1zA1xaq2w0snOfusbXyFKALwPcTq7ryjo2Prmg/closedform",
+            "method": "School-linked registration form explicitly says enrolment is closed.",
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "closed",
+            "booking_url": "https://docs.google.com/forms/d/e/1FAIpQLScVIiWmRNAp1zA1xaq2w0snOfusbXyFKALwPcTq7ryjo2Prmg/closedform",
+            "method": "Combined information session and campus tour enrolment is closed.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.hfcc.edu.hk/admission/admission_info/",
+            "https://docs.google.com/forms/d/e/1FAIpQLScVIiWmRNAp1zA1xaq2w0snOfusbXyFKALwPcTq7ryjo2Prmg/closedform"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official admissions page and school-linked closed registration form read",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "The school page still displays an enrolment link, but the linked school-created form explicitly reports closure. No opening or closing date is published in the evidence read."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -38454,8 +38849,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -38463,13 +38859,31 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.hfcc.edu.hk/admission/admission_info/",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
+        },
+        {
+          "type": "school_linked_registration",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScVIiWmRNAp1zA1xaq2w0snOfusbXyFKALwPcTq7ryjo2Prmg/closedform",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "170569",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -39808,7 +40222,70 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-545201-2026-12-19-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "2027–2028入學簡介會、校園導賞暨25周年校慶嘉年華",
+          "activity_types": [
+            "Admission talk",
+            "Campus tour",
+            "Anniversary carnival"
+          ],
+          "start_date": "2026-12-19",
+          "end_date": null,
+          "start_time": null,
+          "end_time": null,
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": null,
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://forms.gle/VLTHw5DZJ3N5BA2Q6",
+            "method": "Combined event registration link is published; separate tour/carnival access requirements unknown.",
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://forms.gle/VLTHw5DZJ3N5BA2Q6",
+            "method": "Official school recent-news link names the event and date and links a registration form; redirect could not be read.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://sunfc.edu.hk/zh_tw/news/view?id=76"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official school page read; date and programme facts checked",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "The event is confirmed by the official school page’s recent-news registration link, not by the unrelated article heading.",
+            "No times, booking opening/closing dates or capacity are verified."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -39822,8 +40299,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -39831,13 +40309,22 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://sunfc.edu.hk/zh_tw/news/view?id=76",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "545201",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -46335,7 +46822,84 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-190853-2026-12-06-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "S1 Information Day",
+          "activity_types": [
+            "Information day",
+            "Campus visit"
+          ],
+          "start_date": "2026-12-06",
+          "end_date": null,
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": "Hall, King Ling College",
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": null,
+            "method": null,
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": true,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://bit.ly/4jOZcxC",
+            "method": "Online registration required; maximum three participants per family. Linked form could not be read; capacity unknown.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [
+            {
+              "title": "First session",
+              "start_time": "09:30",
+              "end_time": "10:30",
+              "registration_status": "unknown",
+              "checked_date": "2026-11-30"
+            },
+            {
+              "title": "Second session",
+              "start_time": "11:00",
+              "end_time": "12:00",
+              "registration_status": "unknown",
+              "checked_date": "2026-11-30"
+            }
+          ],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.kingling.edu.hk/en/particulars-2027-2028-s1-information-day"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official school page read; date and programme facts checked",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "Two sessions with a break from 10:30 to 11:00. School specifies registration but no opening or closing dates.",
+            "The registration redirect was inaccessible through the research tool; no booking availability is claimed."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -46349,8 +46913,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -46358,13 +46923,22 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.kingling.edu.hk/en/particulars-2027-2028-s1-information-day",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "190853",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -85112,7 +85686,69 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-170488-2026-12-05-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "S1 Information Day",
+          "activity_types": [
+            "Admission talk",
+            "Campus tour"
+          ],
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": null,
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://docs.google.com/forms/d/e/1FAIpQLSfJg_nC9QP8xp-1W9huWjiZOdyhJYhsG2Q6OVsn1DSeh9IupQ/viewform",
+            "method": "Combined programme enrolment link; booking dates and capacity unknown.",
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://docs.google.com/forms/d/e/1FAIpQLSfJg_nC9QP8xp-1W9huWjiZOdyhJYhsG2Q6OVsn1DSeh9IupQ/viewform",
+            "method": "School-linked enrolment form first page renders; capacity and later session choices were not verified.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.spslt.edu.hk/news",
+            "https://docs.google.com/forms/d/e/1FAIpQLSfJg_nC9QP8xp-1W9huWjiZOdyhJYhsG2Q6OVsn1DSeh9IupQ/viewform"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official news page and school-linked registration form first page read",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "The Chinese announcement gives 09:00–12:00. The form has an accessible first page but does not establish remaining seats."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -85126,8 +85762,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -85135,13 +85772,31 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.spslt.edu.hk/news",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
+        },
+        {
+          "type": "school_linked_registration",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJg_nC9QP8xp-1W9huWjiZOdyhJYhsG2Q6OVsn1DSeh9IupQ/viewform",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "170488",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -85828,7 +86483,91 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-530689-2026-12-05-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "Form One Admission Talk and Campus Visit",
+          "activity_types": [
+            "Admission talk",
+            "Campus visit"
+          ],
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "start_time": "14:00",
+          "end_time": "17:00",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": "School Hall, St. Rose of Lima’s College",
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": null,
+            "method": null,
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://forms.gle/hFkV5Sia3TBchEQU6",
+            "method": "School provides online enrolment; linked form was inaccessible, so current availability is unknown.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [
+            {
+              "title": "On-site registration",
+              "start_time": "14:00",
+              "end_time": "14:30",
+              "registration_status": "unknown",
+              "checked_date": "2026-11-30"
+            },
+            {
+              "title": "Admission talk",
+              "start_time": "14:30",
+              "end_time": "15:45",
+              "registration_status": "unknown",
+              "checked_date": "2026-11-30"
+            },
+            {
+              "title": "Campus visit",
+              "start_time": "15:45",
+              "end_time": "17:00",
+              "registration_status": "unknown",
+              "checked_date": "2026-11-30"
+            }
+          ],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.hksrl.edu.hk/en/content.php?wid=363"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official school page read; date and programme facts checked",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "14:00–14:30 is on-site check-in, not an online booking opening time.",
+            "Hall seating is first come first served, with classroom live broadcast overflow. No public remote session or replay is confirmed."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -85842,8 +86581,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -85851,13 +86591,22 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.hksrl.edu.hk/en/content.php?wid=363",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "530689",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -104990,7 +105739,87 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-552810-2026-12-12-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "S.1 Briefing Session (5) and Campus Tour — Anniversary Open Day",
+          "activity_types": [
+            "Open day",
+            "Admission talk",
+            "Campus tour"
+          ],
+          "start_date": "2026-12-12",
+          "end_date": null,
+          "start_time": "09:15",
+          "end_time": "16:30",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": "United Christian College (Kowloon East), 2 Lee On Lane",
+          "visit_registration": {
+            "required": false,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "not_required",
+            "booking_url": null,
+            "method": "Campus tours are advertised as free to join; this does not establish access to ticketed talks or taster classes.",
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": true,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": "https://www.uccke.edu.hk/2026/11/14/2027-2028-s-1-briefing-session-5-campus-tour-anniversary-open-day/",
+            "method": "One e-ticket per person; school links Eventbrite. Adjacent FULL labels are not clearly assigned to session (5), so availability remains unknown.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [
+            {
+              "title": "Campus tours",
+              "start_time": "09:15",
+              "end_time": "16:30",
+              "registration_status": "not_required",
+              "checked_date": "2026-11-30"
+            },
+            {
+              "title": "S.1 briefing session (5)",
+              "start_time": "10:00",
+              "end_time": "12:00",
+              "registration_status": "unknown",
+              "checked_date": "2026-11-30"
+            }
+          ],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.uccke.edu.hk/event/2027-28-s-1-briefing-session-5-1000am-1200nn/",
+            "https://www.uccke.edu.hk/2026/11/14/2027-2028-s-1-briefing-session-5-campus-tour-anniversary-open-day/"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official school page read; date and programme facts checked",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "Each campus tour is approximately 20 minutes. The wider tour window does not mean the briefing lasts all day.",
+            "Ticketed briefing attendees should arrive 20 minutes early. On-campus live broadcast overflow is described.",
+            "No event registration opening or closing date was stated in the pages read."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -105004,8 +105833,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -105013,13 +105843,31 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.uccke.edu.hk/event/2027-28-s-1-briefing-session-5-1000am-1200nn/",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.uccke.edu.hk/2026/11/14/2027-2028-s-1-briefing-session-5-campus-tour-anniversary-open-day/",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "552810",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -109136,7 +109984,83 @@
       },
       "university_outcomes": [],
       "official_social_accounts": [],
-      "events": [],
+      "events": [
+        {
+          "event_id": "edb-511030-2026-12-05-information-day",
+          "event_year": 2026,
+          "admission_year": "2027/28",
+          "title": "School Information Session on S1 Admission",
+          "activity_types": [
+            "Admission talk"
+          ],
+          "start_date": "2026-12-05",
+          "end_date": null,
+          "start_time": "11:00",
+          "end_time": "15:30",
+          "timezone": "Asia/Hong_Kong",
+          "mode": "On campus",
+          "venue": null,
+          "visit_registration": {
+            "required": null,
+            "opens_date": null,
+            "opens_time": null,
+            "closes_date": null,
+            "closes_time": null,
+            "status": "unknown",
+            "booking_url": null,
+            "method": null,
+            "checked_date": "2026-11-30"
+          },
+          "talk_registration": {
+            "required": true,
+            "opens_date": "2026-11-02",
+            "opens_time": "09:00",
+            "closes_date": "2026-11-20",
+            "closes_time": null,
+            "status": "closed",
+            "booking_url": "https://www.ywgs.edu.hk/s1-admission/",
+            "method": "Register through the school website; school confirms by SMS. Published registration period has ended.",
+            "checked_date": "2026-11-30"
+          },
+          "sessions": [
+            {
+              "title": "First session",
+              "start_time": "11:00",
+              "end_time": "12:15",
+              "registration_status": "closed",
+              "checked_date": "2026-11-30"
+            },
+            {
+              "title": "Second session",
+              "start_time": "14:15",
+              "end_time": "15:30",
+              "registration_status": "closed",
+              "checked_date": "2026-11-30"
+            }
+          ],
+          "replay": {
+            "status": "unknown",
+            "url": null,
+            "type": null
+          },
+          "source_urls": [
+            "https://www.ywgs.edu.hk/s1-admission/"
+          ],
+          "chsc_urls": [],
+          "verification": {
+            "level": "school_page_verified",
+            "checked_date": "2026-11-30",
+            "method": "Official school page read; date and programme facts checked",
+            "notes": "Current official evidence reviewed in a bounded audit; unknown fields are not inferred."
+          },
+          "notes": [
+            "Two alternative sessions with a break from 12:15 to 14:15. Registration status and ticket lookup are separate from new bookings.",
+            "Admission application collection from 7 December is separate from event registration; it is not a new event booking opening."
+          ],
+          "record_type": "dated_event",
+          "event_year_status": "confirmed by cited date evidence"
+        }
+      ],
       "year_coverage": [
         {
           "year": 2024,
@@ -109150,8 +110074,9 @@
         },
         {
           "year": 2026,
-          "status": "not_researched",
-          "notes": "Directory coverage only; historical school-event research not completed. Missing evidence does not establish no event."
+          "status": "dated_event_found",
+          "notes": "Cited event found; this is not an exhaustive review of every event in this year.",
+          "checked_date": "2026-11-30"
         }
       ],
       "sources": [
@@ -109159,13 +110084,22 @@
           "type": "official_directory",
           "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
           "checked_date": "2026-10-26"
+        },
+        {
+          "type": "school_website",
+          "url": "https://www.ywgs.edu.hk/s1-admission/",
+          "checked_date": "2026-11-30",
+          "access_status": "read",
+          "supports": [
+            "2026 event and/or registration facts; see event notes for access limitations"
+          ]
         }
       ],
       "monitoring": {
         "scheduled_monitoring_active": false
       },
       "edb_school_no": "511030",
-      "directory_status": "official_directory_only_history_not_researched",
+      "directory_status": "official_directory_with_reviewed_events",
       "directory_source": {
         "publisher": "Education Bureau / DATA.GOV.HK",
         "url": "https://www.edb.gov.hk/attachment/en/student-parents/sch-info/sch-search/sch-location-info/SCH_LOC_EDB.json",
@@ -111234,8 +112168,8 @@
   "summary": {
     "checked_date": "2026-10-26",
     "schools": 478,
-    "events": 61,
-    "dated_events": 58,
+    "events": 72,
+    "dated_events": 69,
     "undated_leads": 3,
     "districts": 18,
     "schools_by_region": {
@@ -111272,23 +112206,23 @@
     },
     "events_by_year": {
       "2025": 23,
-      "2026": 19,
+      "2026": 30,
       "2024": 16,
       "unknown": 3
     },
     "dated_events_by_year": {
       "2025": 23,
-      "2026": 19,
+      "2026": 30,
       "2024": 16
     },
     "events_by_evidence_level": {
       "chsc_only": 8,
-      "school_page_verified": 37,
+      "school_page_verified": 48,
       "school_search_index_only": 16
     },
     "dated_events_by_evidence_level": {
       "chsc_only": 8,
-      "school_page_verified": 35,
+      "school_page_verified": 46,
       "school_search_index_only": 15
     },
     "schools_with_fee_amount": 54,
@@ -111297,17 +112231,28 @@
     "schools_with_reference_band_2024_onwards": 427,
     "schools_with_outcome_rate": 11,
     "schools_with_official_social_evidence": 5,
-    "dated_school_year_cells": 57,
-    "school_year_cells_checked": 85,
-    "school_year_cells_not_researched": 1349,
-    "schools_with_historical_events": 29,
+    "dated_school_year_cells": 68,
+    "school_year_cells_checked": 96,
+    "school_year_cells_not_researched": 1338,
+    "schools_with_historical_events": 40,
     "validation_errors": 0,
     "validation_warnings": 0
   },
   "reviewed_event_updates": {
-    "checked_date": "2026-11-02",
+    "checked_date": "2026-11-30",
     "school_ids": [
-      "edb-552801"
+      "edb-114111",
+      "edb-170100",
+      "edb-170488",
+      "edb-170569",
+      "edb-190560",
+      "edb-190853",
+      "edb-511030",
+      "edb-530689",
+      "edb-545201",
+      "edb-552801",
+      "edb-552810",
+      "edb-560499"
     ],
     "source": "seed/reviewed-events.json"
   },

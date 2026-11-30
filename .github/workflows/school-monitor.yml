@@ -55,6 +55,10 @@ jobs:
           test "$GITHUB_REPOSITORY" = 'lamwanho/hk-secondary-school-crawler'
           test "$(gh api "repos/$GITHUB_REPOSITORY" --jq '.private')" = false
           test -d .git || exit 0
+          if test -f docs/data/monitor.json; then
+            python scripts/school-monitor-ui.py
+            git add -- docs/data/monitor-ui.json
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for path in docs/data/monitor.json docs/data/monitor-state.json docs/data/monitor-history; do
@@ -97,6 +101,10 @@ jobs:
           test "$GITHUB_REPOSITORY" = 'lamwanho/hk-secondary-school-crawler'
           test "$(gh api "repos/$GITHUB_REPOSITORY" --jq '.private')" = false
           test -d .git || exit 0
+          if test -f docs/data/monitor.json; then
+            python scripts/school-monitor-ui.py
+            git add -- docs/data/monitor-ui.json
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for path in docs/data/monitor.json docs/data/monitor-state.json docs/data/monitor-history; do

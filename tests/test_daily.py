@@ -113,6 +113,17 @@ class WorkflowBoundaryTests(unittest.TestCase):
         self.assertIn("--max-seconds 4500", self.workflow)
         self.assertIn("--max-seconds 2700", self.workflow)
 
+    def test_compact_feed_is_built_inside_public_guard_before_only_its_path_is_added(self):
+        for job in re.split(r"^  (?:daily|deeper):\s*$", self.workflow, flags=re.M)[1:]:
+            publication = job.split('if: always()', 1)[1]
+            guard = publication.index("--jq '.private'")
+            build = publication.index('python scripts/school-monitor-ui.py')
+            stage = publication.index('git add -- docs/data/monitor-ui.json')
+            commit = publication.index('git commit')
+            self.assertLess(guard, build)
+            self.assertLess(build, stage)
+            self.assertLess(stage, commit)
+
 
 if __name__ == "__main__":
     unittest.main()

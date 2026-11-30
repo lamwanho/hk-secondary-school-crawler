@@ -2388,9 +2388,20 @@
     }
   ],
   "reviewed_event_updates": {
-    "checked_date": "2026-11-02",
+    "checked_date": "2026-11-30",
     "school_ids": [
-      "edb-552801"
+      "edb-114111",
+      "edb-170100",
+      "edb-170488",
+      "edb-170569",
+      "edb-190560",
+      "edb-190853",
+      "edb-511030",
+      "edb-530689",
+      "edb-545201",
+      "edb-552801",
+      "edb-552810",
+      "edb-560499"
     ],
     "source": "seed/reviewed-events.json"
   },

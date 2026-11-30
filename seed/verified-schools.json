@@ -1802,12 +1802,16 @@
             "opens_date": "2026-11-02",
             "opens_time": null,
             "closes_date": "2026-11-16",
-            "status": "registration_period",
+            "status": "closed",
             "booking_url": "https://www.hkugac.edu.hk/engage/as-a-student/admission-info-day",
             "method": "Registration period 2–16 November; closes at 16:00 on 16 November. Tickets allocated by computer randomisation; successful applicants notified by email on 23 November. Opening time and live form availability not verified.",
             "closes_time": "16:00",
             "confirmation_date": "2026-11-23",
-            "checked_date": "2026-11-02"
+            "checked_date": "2026-11-30",
+            "previous_observation": {
+              "status": "registration_period",
+              "checked_date": "2026-11-02"
+            }
           },
           "sessions": [
             {
@@ -1837,8 +1841,8 @@
           "chsc_urls": [],
           "verification": {
             "level": "school_page_verified",
-            "notes": "Re-read the correct official Admission Info Day page supplied by the owner. Replaces the incorrect admission-seminars URL. This page confirms event and seminar dates; it does not explicitly waive registration for general visits.",
-            "checked_date": "2026-11-02"
+            "notes": "Re-read the correct official Admission Info Day page supplied by the owner. Replaces the incorrect admission-seminars URL. This page confirms event and seminar dates; it does not explicitly waive registration for general visits. Rechecked on 30 November 2026: the official page still publishes 5 December 08:30–12:30; the seminar booking deadline was 16 November at 16:00.",
+            "checked_date": "2026-11-30"
           },
           "notes": [
             "A 30-minute guided tour follows each seminar; general school-tour station operates 08:30–12:00.",
@@ -1884,7 +1888,7 @@
         {
           "url": "https://www.hkugac.edu.hk/engage/as-a-student/admission-info-day",
           "type": "school_website",
-          "checked_date": "2026-11-02",
+          "checked_date": "2026-11-30",
           "access_status": "read",
           "supports": [
             "2027-2028 S1 Admission Info Day",
